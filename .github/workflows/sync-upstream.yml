@@ -1,0 +1,39 @@
+name: Sync skills from author repos
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # every day at 03:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pull latest skills from the authors
+        run: |
+          set -euo pipefail
+          tmp=$(mktemp -d)
+          git clone --depth 1 https://github.com/Leonxlnx/taste-skill.git "$tmp/taste-skill"
+          git clone --depth 1 https://github.com/vercel-labs/skills.git "$tmp/vercel-skills"
+
+          # taste-skill: the folder must match the skill's name (design-taste-frontend) for claude.ai
+          rsync -a --delete "$tmp/taste-skill/skills/taste-skill/" plugins/taste-skill/skills/design-taste-frontend/
+          cp "$tmp/taste-skill/LICENSE" plugins/taste-skill/LICENSE
+
+          # find-skills: copy only the skill, not the whole CLI repo
+          rsync -a --delete "$tmp/vercel-skills/skills/find-skills/" plugins/find-skills/skills/find-skills/
+          cp "$tmp/vercel-skills/LICENSE" plugins/find-skills/LICENSE
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A plugins
+          if git diff --cached --quiet; then echo "No upstream changes"; exit 0; fi
+          git commit -m "Sync skills from author repos"
+          git push

@@ -1,6 +1,8 @@
 {
   "name": "my-skills",
-  "owner": { "name": "Personal skills marketplace" },
+  "owner": {
+    "name": "Personal skills marketplace"
+  },
   "metadata": {
     "description": "Points Claude at skill repos that don't ship their own plugin file. Skill files are fetched from each author's repo, so author updates flow through."
   },
@@ -8,49 +10,83 @@
     {
       "name": "emil-skills",
       "description": "Emil Kowalski's design-engineering and animation skills (animate, apple-design, review-animations, prototype, and more).",
-      "source": { "source": "url", "url": "https://github.com/emilkowalski/skills.git" },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/emilkowalski/skills.git"
+      },
       "homepage": "https://github.com/emilkowalski/skills",
       "strict": false,
-      "skills": ["./skills/"]
+      "skills": [
+        "./skills/"
+      ]
     },
     {
       "name": "vercel-agent-skills",
       "description": "Vercel Engineering skills: React/Next.js best practices, React Native, composition patterns, view transitions, deploy to Vercel, web design guidelines.",
-      "source": { "source": "url", "url": "https://github.com/vercel-labs/agent-skills.git" },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/vercel-labs/agent-skills.git"
+      },
       "homepage": "https://github.com/vercel-labs/agent-skills",
       "strict": false,
-      "skills": ["./skills/"]
+      "skills": [
+        "./skills/"
+      ]
     },
     {
       "name": "agentation",
       "description": "Agentation visual feedback toolbar for Next.js, plus autonomous design-critique mode.",
-      "source": { "source": "url", "url": "https://github.com/benjitaylor/agentation.git" },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/benjitaylor/agentation.git"
+      },
       "homepage": "https://github.com/benjitaylor/agentation",
       "strict": false,
-      "skills": ["./skills/"]
-    },
-    {
-      "name": "find-skills",
-      "description": "Discover and install agent skills from skills.sh.",
-      "source": { "source": "url", "url": "https://github.com/vercel-labs/skills.git" },
-      "homepage": "https://github.com/vercel-labs/skills",
-      "strict": false,
-      "skills": ["./skills/"]
+      "skills": [
+        "./skills/"
+      ]
     },
     {
       "name": "convex-skills",
       "description": "Convex backend skills: create components, auth, crons, migrations, billing, reviews, and more.",
-      "source": { "source": "url", "url": "https://github.com/get-convex/agent-skills.git" },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/get-convex/agent-skills.git"
+      },
       "homepage": "https://github.com/get-convex/agent-skills",
       "strict": false,
-      "skills": ["./skills/"]
+      "skills": [
+        "./skills/"
+      ]
     },
     {
       "name": "skill-router",
       "description": "Picks the best installed skill for a task. Kept in this repo (no upstream author repo).",
       "source": "./plugins/skill-router",
       "strict": false,
-      "skills": ["./skills/"]
+      "skills": [
+        "./skills/"
+      ]
+    },
+    {
+      "name": "taste-skill",
+      "description": "tasteskill: anti-slop frontend skill for professional websites (copy of Leonxlnx/taste-skill, synced daily).",
+      "source": "./plugins/taste-skill",
+      "homepage": "https://github.com/Leonxlnx/taste-skill",
+      "strict": false,
+      "skills": [
+        "./skills/"
+      ]
+    },
+    {
+      "name": "find-skills",
+      "description": "Discover and install agent skills from skills.sh (copy of vercel-labs/skills, synced daily).",
+      "source": "./plugins/find-skills",
+      "homepage": "https://github.com/vercel-labs/skills",
+      "strict": false,
+      "skills": [
+        "./skills/"
+      ]
     }
   ]
 }
