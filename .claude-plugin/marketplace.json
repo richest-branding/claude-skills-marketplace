@@ -4,7 +4,7 @@
     "name": "Personal skills marketplace"
   },
   "metadata": {
-    "description": "Points Claude at skill repos that don't ship their own plugin file. Skill files are fetched from each author's repo, so author updates flow through."
+    "description": "All my Claude skills and plugins in one place. External plugins are pinned to each author's latest commit by a daily GitHub job; taste-skill and find-skills are copied in daily because claude.ai rejects them from their original repos."
   },
   "plugins": [
     {
@@ -12,7 +12,8 @@
       "description": "Emil Kowalski's design-engineering and animation skills (animate, apple-design, review-animations, prototype, and more).",
       "source": {
         "source": "url",
-        "url": "https://github.com/emilkowalski/skills.git"
+        "url": "https://github.com/emilkowalski/skills.git",
+        "sha": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
       },
       "homepage": "https://github.com/emilkowalski/skills",
       "strict": false,
@@ -25,7 +26,8 @@
       "description": "Vercel Engineering skills: React/Next.js best practices, React Native, composition patterns, view transitions, deploy to Vercel, web design guidelines.",
       "source": {
         "source": "url",
-        "url": "https://github.com/vercel-labs/agent-skills.git"
+        "url": "https://github.com/vercel-labs/agent-skills.git",
+        "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
       },
       "homepage": "https://github.com/vercel-labs/agent-skills",
       "strict": false,
@@ -38,7 +40,8 @@
       "description": "Agentation visual feedback toolbar for Next.js, plus autonomous design-critique mode.",
       "source": {
         "source": "url",
-        "url": "https://github.com/benjitaylor/agentation.git"
+        "url": "https://github.com/benjitaylor/agentation.git",
+        "sha": "0e3236eb1a0f5577852ab7bb5121f5dd46d42f1d"
       },
       "homepage": "https://github.com/benjitaylor/agentation",
       "strict": false,
@@ -51,7 +54,8 @@
       "description": "Convex backend skills: create components, auth, crons, migrations, billing, reviews, and more.",
       "source": {
         "source": "url",
-        "url": "https://github.com/get-convex/agent-skills.git"
+        "url": "https://github.com/get-convex/agent-skills.git",
+        "sha": "603f4920e15334e26614dcdca44816a4007ee255"
       },
       "homepage": "https://github.com/get-convex/agent-skills",
       "strict": false,
@@ -87,6 +91,59 @@
       "skills": [
         "./skills/"
       ]
+    },
+    {
+      "name": "impeccable",
+      "description": "Design fluency for frontend development: 1 skill with 24 commands (/impeccable polish, audit, critique and more) and anti-pattern detection.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/pbakaus/impeccable.git",
+        "path": "plugin",
+        "sha": "2fc5e1459efbbf06d92c7306517c286bf12490cf"
+      },
+      "homepage": "https://github.com/pbakaus/impeccable"
+    },
+    {
+      "name": "gsap-skills",
+      "description": "Official GSAP skills: tweens, timelines, ScrollTrigger, plugins, utilities, React hooks, performance.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/greensock/gsap-skills.git",
+        "sha": "aed9cfd3277740755f6bfc1155c7aa645403b760"
+      },
+      "homepage": "https://github.com/greensock/gsap-skills"
+    },
+    {
+      "name": "watch",
+      "description": "Watch a video (URL or local path): frames via ffmpeg, transcript via captions or Whisper.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/bradautomates/claude-video.git",
+        "sha": "03ceb42f7fa2c4439aca01752118044baabffb8f"
+      },
+      "homepage": "https://github.com/bradautomates/claude-video"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "description": "UI/UX design intelligence: searchable styles, palettes, font pairings, UX guidelines, plus banner, brand, design-system, slides and shadcn styling skills.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+        "sha": "11ca2b3bdd555649f278ee348c32a9302b24dcf1"
+      },
+      "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "strict": false
+    },
+    {
+      "name": "core-3d-animation",
+      "description": "Core 3D and animation stack: Three.js, GSAP ScrollTrigger, React Three Fiber, Motion (Framer Motion), Babylon.js.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/freshtechbro/claudedesignskills.git",
+        "path": "plugins/bundles/core-3d-animation",
+        "sha": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd"
+      },
+      "homepage": "https://github.com/freshtechbro/claudedesignskills"
     }
   ]
 }
