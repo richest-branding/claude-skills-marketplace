@@ -35,3 +35,8 @@ turn on **Sync automatically**, then click **Add** on each plugin.
 ```
 
 Then `/plugin` → Marketplaces → claude-skills-marketplace → Enable auto-update, and install the plugins you want.
+
+## Where updates do and don't reach
+
+- **claude.ai** and **Claude Code plugins** follow this repo.
+- Skills copied by hand or by `npx skills add` (for example `~/.agents/skills`) are separate copies and do not follow it.
