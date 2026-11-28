@@ -39,4 +39,4 @@ Then `/plugin` → Marketplaces → claude-skills-marketplace → Enable auto-up
 ## Where updates do and don't reach
 
 - **claude.ai** and **Claude Code plugins** follow this repo.
-- Skills copied by hand or by `npx skills add` (for example `~/.agents/skills`) are separate copies and do not follow it.
+- Skills copied by hand or by `npx skills add` (for example `~/.agents/skills`) are separate copies and do not follow it; update them with `npx skills update` or remove them.
