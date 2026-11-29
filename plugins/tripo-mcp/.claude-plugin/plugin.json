@@ -1,0 +1,16 @@
+{
+  "name": "tripo-mcp",
+  "version": "1.0.0",
+  "description": "Tripo AI text/image-to-3D through Blender. Needs the Tripo Blender add-on running; see TOOLKIT.md.",
+  "author": {
+    "name": "Richest Branding"
+  },
+  "mcpServers": {
+    "tripo": {
+      "command": "uvx",
+      "args": [
+        "tripo-mcp"
+      ]
+    }
+  }
+}

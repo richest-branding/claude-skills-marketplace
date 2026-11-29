@@ -1,0 +1,19 @@
+{
+  "name": "scrapling-mcp",
+  "version": "1.0.0",
+  "description": "Scrapling's local scraping MCP server (handles anti-bot pages). First run downloads browsers.",
+  "author": {
+    "name": "Richest Branding"
+  },
+  "mcpServers": {
+    "scrapling": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "scrapling[ai]",
+        "scrapling",
+        "mcp"
+      ]
+    }
+  }
+}

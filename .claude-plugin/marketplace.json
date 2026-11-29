@@ -4,7 +4,7 @@
     "name": "Personal skills marketplace"
   },
   "metadata": {
-    "description": "All my Claude skills and plugins in one place. External plugins are pinned to each author's latest commit by a daily GitHub job; taste-skill and find-skills are copied in daily because claude.ai rejects them from their original repos."
+    "description": "Richest Branding's Claude plugins: design, motion, 3D, video, SEO, marketing, scraping and security skills plus MCP bundles. Plugins from Anthropic's official marketplaces are installed by scripts/setup and listed in TOOLKIT.md."
   },
   "plugins": [
     {
@@ -64,15 +64,6 @@
       ]
     },
     {
-      "name": "skill-router",
-      "description": "Picks the best installed skill for a task. Kept in this repo (no upstream author repo).",
-      "source": "./plugins/skill-router",
-      "strict": false,
-      "skills": [
-        "./skills/"
-      ]
-    },
-    {
       "name": "taste-skill",
       "description": "tasteskill: anti-slop frontend skill for professional websites (copy of Leonxlnx/taste-skill, synced daily).",
       "source": "./plugins/taste-skill",
@@ -99,7 +90,7 @@
         "source": "git-subdir",
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin",
-        "sha": "2fc5e1459efbbf06d92c7306517c286bf12490cf"
+        "sha": "89dd7ea1627fa5a68fc528212293fa9e46ee8972"
       },
       "homepage": "https://github.com/pbakaus/impeccable"
     },
@@ -129,7 +120,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-        "sha": "11ca2b3bdd555649f278ee348c32a9302b24dcf1"
+        "sha": "968fb3156775cd86f2b2be8652fa25971b9ecacd"
       },
       "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "strict": false
@@ -144,6 +135,298 @@
         "sha": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd"
       },
       "homepage": "https://github.com/freshtechbro/claudedesignskills"
+    },
+    {
+      "name": "taste-extras",
+      "description": "Taste-family extra skills: brandkit, minimalist-ui, industrial-brutalist-ui, high-end-visual-design, redesign-existing-projects, image-to-code, imagegen-frontend-web and -mobile, stitch-design-taste, gpt-taste, full-output-enforcement.",
+      "source": "./plugins/taste-extras",
+      "homepage": "https://github.com/Leonxlnx/taste-skill",
+      "strict": false,
+      "skills": [
+        "./skills/"
+      ]
+    },
+    {
+      "name": "agent-browser",
+      "description": "Vercel agent-browser skill: fast, low-token browser control (needs the agent-browser CLI).",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/vercel-labs/agent-browser.git",
+        "sha": "3f43a2affd9944298104b7bb39d5f241aef85e91"
+      },
+      "homepage": "https://github.com/vercel-labs/agent-browser",
+      "strict": false,
+      "skills": [
+        "./skills/agent-browser"
+      ]
+    },
+    {
+      "name": "egm",
+      "description": "Google's Elephant-Goldfish Model: write a spec with full context, then review it with fresh-context reviewers.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/google/elephant-goldfish-model.git",
+        "sha": "46933754e63c0424daa9c270d7e0734245d79560"
+      },
+      "homepage": "https://github.com/google/elephant-goldfish-model"
+    },
+    {
+      "name": "graphify",
+      "description": "Turn a codebase or folder into a queryable knowledge graph (skills, hooks and a local MCP).",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Graphify-Labs/graphify.git",
+        "sha": "5d962d2da8a9d8f50d632aaa8686d63dcf2450ff"
+      },
+      "homepage": "https://github.com/Graphify-Labs/graphify"
+    },
+    {
+      "name": "cli-anything",
+      "description": "Build agent-friendly command-line interfaces for any desktop app.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/HKUDS/CLI-Anything.git",
+        "path": "cli-anything-plugin",
+        "sha": "34f519533bc175d2fe287ab8316b0dd99bb9cc43"
+      },
+      "homepage": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+      "name": "21st",
+      "description": "21st.dev component search and code (MCP). Needs API_KEY_21ST from 21st.dev/mcp.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/21st-dev/magic-mcp.git",
+        "sha": "6b5299e8a83ceffa73d4fc4e148905bb3eeeeb55"
+      },
+      "homepage": "https://21st.dev/mcp"
+    },
+    {
+      "name": "mobbin",
+      "description": "Mobbin MCP plus skills: search 600,000+ real app screens and redesign a screen from real patterns.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/mobbin/skills.git",
+        "sha": "29833bd81a9d40dc35b95f5a591b4561787f040a"
+      },
+      "homepage": "https://github.com/mobbin/skills"
+    },
+    {
+      "name": "hallmark",
+      "description": "Hallmark anti-slop design skill with 50 themes and a real-browser check.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Nutlope/hallmark.git",
+        "path": "skills",
+        "sha": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92"
+      },
+      "homepage": "https://github.com/Nutlope/hallmark",
+      "strict": false,
+      "skills": [
+        "./hallmark"
+      ]
+    },
+    {
+      "name": "unslop",
+      "description": "Turns AI-looking UI into a designed interface with its own character.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/heydamir/unslop.git",
+        "sha": "620163eedb3529d9cd23a3994ed8d287d06f760d"
+      },
+      "homepage": "https://github.com/heydamir/unslop"
+    },
+    {
+      "name": "reanimate",
+      "description": "Copy an animation from a site, video or GIF and refine it frame by frame until it matches (needs Bun).",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/NiazMorshed2007/reanimate.git",
+        "sha": "3f7a55a2986a84ca2173e86ee9127eefe31d046d"
+      },
+      "homepage": "https://github.com/NiazMorshed2007/reanimate",
+      "strict": false,
+      "skills": [
+        "./skills/"
+      ]
+    },
+    {
+      "name": "mcp-for-blender",
+      "description": "Blender MCP: build and edit 3D scenes in your running Blender (needs the Blender add-on).",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/ahujasid/blender-mcp.git",
+        "path": "integrations/claude/mcp-for-blender",
+        "sha": "61054367896ada03694f71591fdbacedb05a5e76"
+      },
+      "homepage": "https://github.com/ahujasid/blender-mcp"
+    },
+    {
+      "name": "blender-skills",
+      "description": "94 Blender workflow skills: modeling, materials, lighting, rendering, pipeline.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/arjun988/blender-skills.git",
+        "sha": "904f095d8f36a6e72adaebb08d07f884a074743d"
+      },
+      "homepage": "https://github.com/arjun988/blender-skills",
+      "strict": false,
+      "skills": [
+        "./.claude/skills/"
+      ]
+    },
+    {
+      "name": "remotion",
+      "description": "Remotion: make videos as React code and render them to MP4.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/remotion-dev/claude-code-plugin.git",
+        "sha": "f96c742d39c84d412f70a6d51908dd366c2d3679"
+      },
+      "homepage": "https://github.com/remotion-dev/claude-code-plugin"
+    },
+    {
+      "name": "lemo-opuscar",
+      "description": "Make short animated films in code across 99 film styles.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/lemomo-ai/lemo-opuscar.git",
+        "path": "plugin",
+        "sha": "439b98af08b04400f8fd8a8dd19cd773c0c96532"
+      },
+      "homepage": "https://github.com/lemomo-ai/lemo-opuscar"
+    },
+    {
+      "name": "claude-seo",
+      "description": "Full SEO suite: technical SEO, E-E-A-T, schema, content and GEO audits with prioritized plans.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/AgriciDaniel/claude-seo.git",
+        "sha": "5d7d85ef32ade08dd4265cb678af8357ca6e6098"
+      },
+      "homepage": "https://github.com/AgriciDaniel/claude-seo"
+    },
+    {
+      "name": "marketing-skills",
+      "description": "Corey Haines' 50+ marketing skills: copywriting, CRO, programmatic SEO, schema, AI search, ads, email.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/coreyhaines31/marketingskills.git",
+        "sha": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64"
+      },
+      "homepage": "https://github.com/coreyhaines31/marketingskills"
+    },
+    {
+      "name": "mcp-search-console",
+      "description": "Google Search Console MCP plus skills (needs Google credentials; see TOOLKIT.md).",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/AminForou/mcp-gsc.git",
+        "sha": "fb2330c16f45c0adf0a8c4981364a4b26f30df41"
+      },
+      "homepage": "https://github.com/AminForou/mcp-gsc"
+    },
+    {
+      "name": "openseo",
+      "description": "OpenSEO hosted MCP: keywords, competitors, site audits, rank and AI-visibility tracking.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/every-app/open-seo.git",
+        "path": "plugins/openseo",
+        "sha": "6f68494e92a695db17f4b22da25e84b9bf1e582c"
+      },
+      "homepage": "https://github.com/every-app/open-seo"
+    },
+    {
+      "name": "karpathy-skills",
+      "description": "Andrej Karpathy-style coding rules: think first, keep it simple, small changes, goal-driven.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/multica-ai/andrej-karpathy-skills.git",
+        "sha": "2c606141936f1eeef17fa3043a72095b4765b9c2"
+      },
+      "homepage": "https://github.com/multica-ai/andrej-karpathy-skills"
+    },
+    {
+      "name": "skillspector",
+      "description": "NVIDIA SkillSpector skill: scan a skill for malware and prompt injection before installing it (needs the skillspector CLI).",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/nvidia/skillspector.git",
+        "sha": "636e4293e81c1e49b6730e011e2cdbc1029bd93a"
+      },
+      "homepage": "https://github.com/nvidia/skillspector",
+      "strict": false,
+      "skills": [
+        "./skills/"
+      ]
+    },
+    {
+      "name": "cloudflare-security-audit",
+      "description": "Cloudflare's six-phase security audit skill.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cloudflare/security-audit-skill.git",
+        "sha": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8"
+      },
+      "homepage": "https://github.com/cloudflare/security-audit-skill",
+      "strict": false,
+      "skills": [
+        "./skills/"
+      ]
+    },
+    {
+      "name": "strix-skills",
+      "description": "Strix pentest skills: web app, API and OWASP Top 10 testing, fixing findings, CI scans (needs the strix CLI).",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/usestrix/strix.git",
+        "sha": "aa66dc203809235d11a3d117a9f8d524a1d741ee"
+      },
+      "homepage": "https://github.com/usestrix/strix",
+      "strict": false,
+      "skills": [
+        "./skills/"
+      ]
+    },
+    {
+      "name": "scrapling-skill",
+      "description": "Scrapling skill: write scrapers against Scrapling's current API.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/d4vinci/Scrapling.git",
+        "path": "agent-skill",
+        "sha": "006ca10c141f838f5e08c84083715230e7c847f7"
+      },
+      "homepage": "https://github.com/d4vinci/Scrapling",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "ui-mcps",
+      "description": "Local MCP servers: shadcn and Magic UI.",
+      "source": "./plugins/ui-mcps",
+      "homepage": "https://ui.shadcn.com/docs/mcp"
+    },
+    {
+      "name": "google-marketing-mcps",
+      "description": "Google Analytics (GA4) and Google Ads official MCP servers (need Google credentials).",
+      "source": "./plugins/google-marketing-mcps",
+      "homepage": "https://github.com/googleanalytics/google-analytics-mcp"
+    },
+    {
+      "name": "tripo-mcp",
+      "description": "Tripo AI text/image-to-3D through Blender.",
+      "source": "./plugins/tripo-mcp",
+      "homepage": "https://github.com/Tripo-Developer/tripo-mcp"
+    },
+    {
+      "name": "scrapling-mcp",
+      "description": "Scrapling local scraping MCP server.",
+      "source": "./plugins/scrapling-mcp",
+      "homepage": "https://github.com/d4vinci/Scrapling"
     }
   ]
 }

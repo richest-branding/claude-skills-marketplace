@@ -1,0 +1,25 @@
+{
+  "name": "ui-mcps",
+  "version": "1.0.0",
+  "description": "Local MCP servers for UI work: shadcn (components from any shadcn registry) and Magic UI (animated components).",
+  "author": {
+    "name": "Richest Branding"
+  },
+  "mcpServers": {
+    "shadcn": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "shadcn@latest",
+        "mcp"
+      ]
+    },
+    "magicui": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@magicuidesign/mcp@latest"
+      ]
+    }
+  }
+}
