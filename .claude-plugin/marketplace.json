@@ -274,7 +274,7 @@
         "source": "git-subdir",
         "url": "https://github.com/ahujasid/blender-mcp.git",
         "path": "integrations/claude/mcp-for-blender",
-        "sha": "61054367896ada03694f71591fdbacedb05a5e76"
+        "sha": "3b8cb5d047408a1cc0d5430deea6d2d85ec67073"
       },
       "homepage": "https://github.com/ahujasid/blender-mcp"
     },
@@ -366,7 +366,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nvidia/skillspector.git",
-        "sha": "636e4293e81c1e49b6730e011e2cdbc1029bd93a"
+        "sha": "293a049b44203f5d61803e9f0c1b5686c9334ec8"
       },
       "homepage": "https://github.com/nvidia/skillspector",
       "strict": false,
