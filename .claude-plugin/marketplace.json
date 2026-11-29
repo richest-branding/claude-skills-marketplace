@@ -150,14 +150,15 @@
       "name": "agent-browser",
       "description": "Vercel agent-browser skill: fast, low-token browser control (needs the agent-browser CLI).",
       "source": {
-        "source": "url",
+        "source": "git-subdir",
         "url": "https://github.com/vercel-labs/agent-browser.git",
+        "path": "skills",
         "sha": "3f43a2affd9944298104b7bb39d5f241aef85e91"
       },
       "homepage": "https://github.com/vercel-labs/agent-browser",
       "strict": false,
       "skills": [
-        "./skills/agent-browser"
+        "./agent-browser"
       ]
     },
     {
