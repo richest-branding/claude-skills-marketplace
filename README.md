@@ -1,42 +1,54 @@
 # claude-skills-marketplace
 
-All my Claude skills and plugins in one Claude plugin marketplace. Every skill comes from its original author:
+Richest Branding's Claude plugin marketplace: design, UI, motion, 3D, video, SEO, marketing, scraping and security skills, plus bundles of MCP servers.
 
-| Plugin | Author repo |
-|---|---|
-| taste-skill | https://github.com/Leonxlnx/taste-skill (copied in daily) |
-| impeccable | https://github.com/pbakaus/impeccable |
-| ui-ux-pro-max | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill |
-| gsap-skills | https://github.com/greensock/gsap-skills |
-| watch | https://github.com/bradautomates/claude-video |
-| core-3d-animation | https://github.com/freshtechbro/claudedesignskills |
-| emil-skills | https://github.com/emilkowalski/skills |
-| vercel-agent-skills | https://github.com/vercel-labs/agent-skills |
-| agentation | https://github.com/benjitaylor/agentation |
-| convex-skills | https://github.com/get-convex/agent-skills |
-| find-skills | https://github.com/vercel-labs/skills (copied in daily) |
-| skill-router | kept in this repo |
+**[TOOLKIT.md](TOOLKIT.md)** lists every tool the team uses, grouped by type of work. For each one it gives its status, what it does, where to use it and how to set it up.
+
+## Set up in about 5 minutes
+
+**New PC (Claude Code).** Run this in PowerShell:
+
+```powershell
+irm https://raw.githubusercontent.com/richest-branding/claude-skills-marketplace/main/scripts/setup.ps1 | iex
+```
+
+The script ([scripts/setup.ps1](scripts/setup.ps1)):
+- adds this marketplace and Anthropic's official ones;
+- installs every plugin;
+- installs the helper command-line tools;
+- turns on the Advisor.
+
+When it finishes, run `/mcp` in Claude Code to sign in to the connectors that ask.
+
+**New Claude account (claude.ai).**
+1. Go to **Customize → Plugins → Add → Add marketplace**.
+2. Enter `richest-branding/claude-skills-marketplace` and turn on **Sync automatically**.
+3. Click **Add** on each plugin.
+4. Add the connectors listed in [TOOLKIT.md](TOOLKIT.md#a-new-claude-account-claudeai).
+
+## What's in this marketplace
+
+38 plugins:
+- Most of them point to the original author's repo, pinned to the author's latest commit.
+- Six live in this repo:
+  - copies:
+    - `taste-skill`
+    - `find-skills`
+    - `taste-extras`, a frozen copy of skills its author no longer publishes
+  - MCP bundles:
+    - `ui-mcps`
+    - `google-marketing-mcps`
+    - `tripo-mcp`
+    - `scrapling-mcp`
+
+Plugins that are in Anthropic's verified marketplaces aren't duplicated here. The setup script installs them from there. They include Context7, Chrome DevTools, Playwright, Modern Web Guidance, Figma, Firecrawl and Apollo.
 
 ## How updates work
 
-A GitHub Actions job (`.github/workflows/sync-upstream.yml`) runs every day. It pins each plugin to its author's
-latest commit and refreshes the two copied skills. When an author changes something, this repo gets a commit, and
-that commit makes claude.ai (with **Sync automatically** on) and Claude Code (with auto-update on) pull the new version.
+A GitHub Actions job ([.github/workflows/sync-upstream.yml](.github/workflows/sync-upstream.yml)) runs every day:
+1. It pins each plugin to its author's latest commit.
+2. It refreshes the copied skills.
 
-## Set up a new device or account
+When an author changes something, this repo gets a commit. That commit makes claude.ai (with **Sync automatically** on) and Claude Code (with auto-update on) pull the new version.
 
-**claude.ai:** Plugins → Add → Add marketplace → Add from a repository → `richest-branding/claude-skills-marketplace`,
-turn on **Sync automatically**, then click **Add** on each plugin.
-
-**Claude Code:**
-
-```
-/plugin marketplace add richest-branding/claude-skills-marketplace
-```
-
-Then `/plugin` → Marketplaces → claude-skills-marketplace → Enable auto-update, and install the plugins you want.
-
-## Where updates do and don't reach
-
-- **claude.ai** and **Claude Code plugins** follow this repo.
-- Skills copied by hand or by `npx skills add` (for example `~/.agents/skills`) are separate copies and do not follow it; update them with `npx skills update` or remove them.
+To add a plugin, see [Adding a new plugin](TOOLKIT.md#adding-a-new-plugin-to-the-team-marketplace).

@@ -12,12 +12,14 @@ Step "1/5 Marketplaces"
 claude plugin marketplace add richest-branding/claude-skills-marketplace
 claude plugin marketplace add anthropics/claude-plugins-official
 claude plugin marketplace add anthropics/knowledge-work-plugins
+claude plugin marketplace add anthropics/financial-services
 
 Step "2/5 Verified plugins from Anthropic's official marketplaces"
 $official = @("context7","chrome-devtools-mcp","playwright","modern-web-guidance","frontend-design","claude-code-setup",
               "claude-security","code-review","liquid-skills","apollo","figma","firecrawl")
 foreach ($p in $official) { claude plugin install "$p@claude-plugins-official" }
 foreach ($p in @("design","marketing")) { claude plugin install "$p@knowledge-work-plugins" }
+claude plugin install "equity-research@claude-for-financial-services"
 
 Step "3/5 Richest Branding marketplace plugins"
 $ours = @(
@@ -40,6 +42,7 @@ foreach ($p in $ours) { claude plugin install "$p@my-skills" }
 
 Step "4/5 Command-line tools some plugins need"
 npm i -g agent-browser bun
+agent-browser install
 winget install --id yt-dlp.yt-dlp -e --accept-source-agreements --accept-package-agreements --silent
 winget install --id Gyan.FFmpeg -e --accept-source-agreements --accept-package-agreements --silent
 python -m pip install --user -q skillspector strix-agent
