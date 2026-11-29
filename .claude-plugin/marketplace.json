@@ -173,13 +173,29 @@
     },
     {
       "name": "graphify",
-      "description": "Turn a codebase or folder into a queryable knowledge graph (skills, hooks and a local MCP).",
+      "description": "Turn a codebase or folder into a queryable knowledge graph (skills plus local MCP; upstream hooks skipped because their manifest loads them twice).",
       "source": {
-        "source": "url",
+        "source": "git-subdir",
         "url": "https://github.com/Graphify-Labs/graphify.git",
+        "path": "skills",
         "sha": "5d962d2da8a9d8f50d632aaa8686d63dcf2450ff"
       },
-      "homepage": "https://github.com/Graphify-Labs/graphify"
+      "homepage": "https://github.com/Graphify-Labs/graphify",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "mcpServers": {
+        "graphify": {
+          "type": "stdio",
+          "command": "uvx",
+          "args": [
+            "--from",
+            "graphifyy[sql,mcp]==0.9.123",
+            "graphify-mcp"
+          ]
+        }
+      }
     },
     {
       "name": "cli-anything",
@@ -270,11 +286,7 @@
         "url": "https://github.com/arjun988/blender-skills.git",
         "sha": "904f095d8f36a6e72adaebb08d07f884a074743d"
       },
-      "homepage": "https://github.com/arjun988/blender-skills",
-      "strict": false,
-      "skills": [
-        "./.claude/skills/"
-      ]
+      "homepage": "https://github.com/arjun988/blender-skills"
     },
     {
       "name": "remotion",
