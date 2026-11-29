@@ -30,7 +30,7 @@ When it finishes, run `/mcp` in Claude Code to sign in to the connectors that as
 
 38 plugins:
 - Most of them point to the original author's repo, pinned to the author's latest commit.
-- Six live in this repo:
+- Seven live in this repo:
   - copies:
     - `taste-skill`
     - `find-skills`

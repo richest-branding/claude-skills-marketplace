@@ -49,11 +49,26 @@ python -m pip install --user -q skillspector strix-agent
 # uv's default cache folder can be locked by Windows on some PCs (error "os error 32").
 # If Python MCP servers fail to start, run:  Add-Content "$env:APPDATA\uv\uv.toml" 'cache-dir = "C:/Users/<you>/.cache/uv"'
 
-Step "5/5 Settings: Advisor (Sonnet works, Opus advises) and auto-update"
-$settingsPath = Join-Path $HOME ".claude\settings.json"
-if (Test-Path $settingsPath) { $s = Get-Content $settingsPath -Raw | ConvertFrom-Json } else { $s = [pscustomobject]@{} }
+Step "5/5 Settings: Advisor (Sonnet works, Opus advises) and marketplace auto-update (backup: settings.json.bak)"
+$settingsPath = $null
+if (-not $settingsPath) { $settingsPath = Join-Path $HOME ".claude\settings.json" }
+if (Test-Path $settingsPath) {
+  Copy-Item $settingsPath "$settingsPath.bak" -Force
+  $s = [IO.File]::ReadAllText($settingsPath) | ConvertFrom-Json
+} else {
+  New-Item -ItemType Directory -Force (Split-Path $settingsPath) | Out-Null
+  $s = [pscustomobject]@{}
+}
 $s | Add-Member -NotePropertyName advisorModel -NotePropertyValue "opus" -Force
-$s | ConvertTo-Json -Depth 20 | Set-Content $settingsPath -Encoding utf8
+if (-not $s.extraKnownMarketplaces) { $s | Add-Member -NotePropertyName extraKnownMarketplaces -NotePropertyValue ([pscustomobject]@{}) -Force }
+$mk = [pscustomobject]@{ source = [pscustomobject]@{ source = "github"; repo = "richest-branding/claude-skills-marketplace" }; autoUpdate = $true }
+if ($s.extraKnownMarketplaces.'my-skills') {
+  $s.extraKnownMarketplaces.'my-skills' | Add-Member -NotePropertyName autoUpdate -NotePropertyValue $true -Force
+} else {
+  $s.extraKnownMarketplaces | Add-Member -NotePropertyName 'my-skills' -NotePropertyValue $mk -Force
+}
+# Write UTF-8 without a BOM (Windows PowerShell's Set-Content -Encoding utf8 adds one).
+[IO.File]::WriteAllText($settingsPath, ($s | ConvertTo-Json -Depth 32), (New-Object Text.UTF8Encoding $false))
 
 Write-Host "`nDone. Restart Claude Code, then run /mcp to sign in to Context7, Apollo, Figma, Firecrawl, Mobbin and the others marked 'Needs authentication'." -ForegroundColor Green
 Write-Host "gstack is optional and per-PC: see TOOLKIT.md, section 'gstack'." -ForegroundColor Green

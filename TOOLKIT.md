@@ -44,6 +44,16 @@ The **Works in** column uses these words:
 | Claude Code | Claude Code in a terminal, or the Code tab of Claude Desktop. It runs on the PC, so each PC installs it once (the setup script does this). |
 | This PC | Installed by hand on one PC only. |
 
+The **How it works** column uses these words:
+
+| Kind | How it works |
+|---|---|
+| Skill | Written instructions and reference files. Claude loads them by itself when a task matches, or when you type `/skill-name`. Nothing runs in the background. |
+| Plugin | A package that installs skills, commands, agents, hooks and MCP servers together. |
+| MCP server / Connector | A small server that gives Claude live tools that call a service (Figma, GA4, Blender…). A connector is an MCP server added to your Claude account, so it works on every device. |
+| Hook | A script that runs automatically on an event, for example before a shell command. |
+| CLI | A command-line program that a skill calls, installed on the PC. |
+
 Where plugins come from:
 
 | Source | Short name in the tables |
@@ -73,18 +83,18 @@ Where plugins come from:
 
 ## 1. Web and app development
 
-| Tool | Type | Status | Works in | What it does | Where to use it | Setup | Link |
+| Tool | How it works | Status | Works in | What it does | Where to use it | Setup | Link |
 |---|---|---|---|---|---|---|---|
 | Vercel agent skills | Plugin (my-skills) | ✅ | Everywhere | Vercel's rules for fast React and Next.js, React Native, component patterns, view transitions, web design guidelines and deploying to Vercel. | Every React, Next.js or React Native build and review. | Included in setup. | [GitHub](https://github.com/vercel-labs/agent-skills) |
 | Modern Web Guidance | Plugin (official, Verified by Google Chrome) | ✅ | Everywhere | Up-to-date guidance from the browser teams so Claude uses modern CSS, HTML and browser APIs instead of old workarounds. | Any website or portal front end. | Included in setup. On claude.ai it is in the directory. | [GitHub](https://github.com/GoogleChrome/modern-web-guidance) |
 | Context7 | MCP (official plugin + claude.ai connector) | 🔑 | Everywhere | Fetches the current docs and code examples for any library (Next.js, Tailwind, Prisma, Django, Spring…) while Claude codes. | Stops Claude using outdated APIs in every Python, Java, Node and React project. | Claude Code: `/mcp` → context7 → sign in. claude.ai: Connectors → Context7 → Connect. | [GitHub](https://github.com/upstash/context7) |
 | Chrome DevTools MCP | MCP (official plugin) | ✅ | Claude Code | Google's server. Claude opens real Chrome, reads console and network errors, records performance traces, and checks Core Web Vitals and Lighthouse scores. | Debugging client sites, speed work before launch, technical SEO. | Included in setup. Needs Chrome installed. | [GitHub](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | Playwright MCP | MCP (official plugin) | ✅ | Claude Code | Microsoft's browser automation server: clicks, forms, screenshots and test scripts. | End-to-end tests and screenshots. | Included in setup. | [GitHub](https://github.com/microsoft/playwright-mcp) |
-| agent-browser | Plugin (my-skills) + CLI | ✅ | Claude Code (skill also on claude.ai) | Vercel's fast browser control for agents. Uses far fewer tokens than Playwright MCP. | Everyday browsing, testing flows, pages that need clicks. Needed by agentation's self-driving mode. | Setup runs `npm i -g agent-browser`. Then run `agent-browser install` once to download its Chrome. | [GitHub](https://github.com/vercel-labs/agent-browser) |
+| agent-browser | Plugin (my-skills) + CLI | ✅ | Claude Code (skill also on claude.ai) | Vercel's fast browser control for agents. Uses far fewer tokens than Playwright MCP. | Everyday browsing, testing flows, pages that need clicks. Needed by agentation's self-driving mode. | Setup runs `npm i -g agent-browser` and `agent-browser install` (downloads its Chrome). | [GitHub](https://github.com/vercel-labs/agent-browser) |
 | Convex skills | Plugin (my-skills) | ✅ | Everywhere | About 35 skills for the Convex backend: schema, auth, crons, migrations, billing and reviews. | Only projects that use Convex. | Included in setup. | [GitHub](https://github.com/get-convex/agent-skills) |
 | Shopify Liquid skills | Plugin (official) | ✅ | Everywhere | Liquid basics, theme coding standards and accessibility rules for Shopify themes. | Client Shopify stores and theme edits. | Included in setup. | [GitHub](https://github.com/Shopify/liquid-skills) |
 | Elephant-Goldfish Model (egm) | Plugin (my-skills) | ✅ | Everywhere | Google's method: write a spec with full context, then have fresh-context reviewers critique it before coding. | Planning a big portal feature or client app. Uses many tokens. | Included in setup. | [GitHub](https://github.com/google/elephant-goldfish-model) |
-| Graphify | Plugin (my-skills) with a local MCP | ✅ | Claude Code (skills also on claude.ai) | Turns a codebase or folder into a knowledge graph, so Claude reads less code to answer questions. | Large, long-running codebases. Little value on small sites. | Included in setup. The MCP runs through `uvx`. | [GitHub](https://github.com/Graphify-Labs/graphify) |
+| Graphify | Plugin (my-skills) with a local MCP | ✅ | Claude Code (skill also on claude.ai) | Turns a codebase or folder into a knowledge graph, so Claude reads less code to answer questions. | Large, long-running codebases. Little value on small sites. | Included in setup. The MCP runs through `uvx`. The author's auto-update hooks are left out because their manifest loads them twice. | [GitHub](https://github.com/Graphify-Labs/graphify) |
 | CLI-Anything | Plugin (my-skills) | ✅ | Everywhere | Builds command-line wrappers so agents can drive desktop apps. | Automating a desktop app that has no API. | Included in setup. | [GitHub](https://github.com/HKUDS/CLI-Anything) |
 | Karpathy skills | Plugin (my-skills) | ✅ | Everywhere | Four coding rules: think first, keep it simple, make small changes, stay goal-driven. | Always on for coding. Costs almost no context. | Included in setup. | [GitHub](https://github.com/multica-ai/andrej-karpathy-skills) |
 | gstack | Skill pack + hooks | ✅ | This PC | Garry Tan's 60+ role skills (`/review`, `/qa`, `/gstack-ship`, `/plan-eng-review`, `/office-hours`…) plus safety hooks that ask before `rm -rf`, `DROP TABLE` or a force-push. | Opinionated product, engineering and QA reviews on app builds. | Not in the setup script. It is per-PC and needs Bun. See [gstack](#gstack-per-pc). | [GitHub](https://github.com/garrytan/gstack) |
@@ -93,7 +103,7 @@ Where plugins come from:
 
 ## 2. UI components and design
 
-| Tool | Type | Status | Works in | What it does | Where to use it | Setup | Link |
+| Tool | How it works | Status | Works in | What it does | Where to use it | Setup | Link |
 |---|---|---|---|---|---|---|---|
 | shadcn MCP | MCP (my-skills `ui-mcps`) | ✅ | Claude Code | Search, preview and install shadcn/ui components from any registry (Magic UI, Origin UI, React Bits…). | Every React or Next.js UI. | Included in setup. | [Docs](https://ui.shadcn.com/docs/mcp) |
 | Magic UI MCP | MCP (my-skills `ui-mcps`) | ✅ | Claude Code | 150+ animated components (marquees, number tickers, shimmer buttons) built on shadcn and Tailwind. | Landing page effects. | Included in setup. | [Site](https://magicui.design/) |
@@ -113,7 +123,7 @@ Where plugins come from:
 
 ## 3. Web motion and web 3D
 
-| Tool | Type | Status | Works in | What it does | Where to use it | Setup | Link |
+| Tool | How it works | Status | Works in | What it does | Where to use it | Setup | Link |
 |---|---|---|---|---|---|---|---|
 | GSAP skills | Plugin (my-skills) | ✅ | Everywhere | Official GSAP skills: tweens, timelines, ScrollTrigger, SplitText, Flip, React hooks, performance. | Scroll stories, text reveals, page transitions. | Included in setup. | [GitHub](https://github.com/greensock/gsap-skills) |
 | core-3d-animation | Plugin (my-skills) | ✅ | Everywhere | Three.js, React Three Fiber, Babylon.js, GSAP ScrollTrigger and Motion, with a specialist agent for each. | 3D product viewers and WebGL heroes. | Included in setup. | [GitHub](https://github.com/freshtechbro/claudedesignskills) |
@@ -123,7 +133,7 @@ Where plugins come from:
 
 ## 4. 3D models and renders (Blender)
 
-| Tool | Type | Status | Works in | What it does | Where to use it | Setup | Link |
+| Tool | How it works | Status | Works in | What it does | Where to use it | Setup | Link |
 |---|---|---|---|---|---|---|---|
 | Blender MCP | MCP (my-skills `mcp-for-blender`) | 🔑 | Claude Code | Claude controls Blender: objects, materials, lighting, cameras, Python. It can also pull models from Hunyuan3D, Rodin or Sketchfab. | Scene blocking, product-shot setups, batch edits. Save before each session; it runs Python without a sandbox. | Included in setup. Then install the Blender add-on from the repo, open Blender, and click **Connect** in the add-on's sidebar panel. | [GitHub](https://github.com/ahujasid/blender-mcp) |
 | blender-skills | Plugin (my-skills) | ✅ | Everywhere | 94 skills for Blender modeling, materials, lighting, rendering and pipeline work. | Pair with Blender MCP. | Included in setup. | [GitHub](https://github.com/arjun988/blender-skills) |
@@ -132,7 +142,7 @@ Where plugins come from:
 
 ## 5. Images, video and audio
 
-| Tool | Type | Status | Works in | What it does | Where to use it | Setup | Link |
+| Tool | How it works | Status | Works in | What it does | Where to use it | Setup | Link |
 |---|---|---|---|---|---|---|---|
 | Magnific | Connector (custom) | ✅ | Everywhere | Generates and edits images, video, audio and 3D, upscales, and searches licensed stock photos, vectors, icons and videos. | Hero images, upscaling client photos, stock for sites and ads. | Connected. URL: `https://mcp.magnific.com`. | [Magnific MCP](https://www.magnific.com/user/organization/mcp) |
 | Adobe | Connector | ✅ | Everywhere | Photoshop-style edits, Adobe Express designs, Firefly boards, video resize and quick cuts, fonts, stock and PDF tools. | Retouching, resizing for every social format, PDFs and proposals. | Connected. | [Adobe](https://www.adobe.com) |
@@ -145,7 +155,7 @@ Where plugins come from:
 
 ## 6. Branding and packaging
 
-| Tool | Type | Status | Works in | What it does | Where to use it | Setup | Link |
+| Tool | How it works | Status | Works in | What it does | Where to use it | Setup | Link |
 |---|---|---|---|---|---|---|---|
 | brandkit | Skill (in my-skills `taste-extras`) | ✅ | Everywhere | Generates premium brand-guideline boards, logo systems and identity decks as images. | Identity concepts and pitch boards. | Included in setup. | [GitHub](https://github.com/Leonxlnx/taste-skill) |
 | marketing: brand-review | Command (official `marketing`) | ✅ | Everywhere | Checks content against a client's brand voice and guidelines. | Before copy or creative goes to a client. | Included in setup. | [GitHub](https://github.com/anthropics/knowledge-work-plugins) |
@@ -154,7 +164,7 @@ Where plugins come from:
 
 ## 7. SEO, AEO and GEO
 
-| Tool | Type | Status | Works in | What it does | Where to use it | Setup | Link |
+| Tool | How it works | Status | Works in | What it does | Where to use it | Setup | Link |
 |---|---|---|---|---|---|---|---|
 | claude-seo | Plugin (my-skills) | ✅ | Everywhere | Full SEO suite. `/seo audit` runs parallel agents for technical SEO, E-E-A-T, schema, content and GEO, then writes a prioritized plan. | Client audits, pitches, monthly checks. | Included in setup. | [GitHub](https://github.com/AgriciDaniel/claude-seo) |
 | marketingskills (Corey Haines) | Plugin (my-skills `marketing-skills`) | ✅ | Everywhere | 50+ skills: copywriting, CRO, programmatic SEO, schema, AI-search optimization, ads, email, launches. | SEO content, landing-page copy, schema, AEO and GEO. | Included in setup. | [GitHub](https://github.com/coreyhaines31/marketingskills) |
@@ -167,7 +177,7 @@ Where plugins come from:
 
 ## 8. Ads, CRM and reporting
 
-| Tool | Type | Status | Works in | What it does | Where to use it | Setup | Link |
+| Tool | How it works | Status | Works in | What it does | Where to use it | Setup | Link |
 |---|---|---|---|---|---|---|---|
 | marketing (Anthropic) | Plugin (official) | ✅ | Everywhere | Campaign plans, performance reports, competitive briefs, email sequences, content drafts. | Strategy decks and client reports. | Included in setup. | [GitHub](https://github.com/anthropics/knowledge-work-plugins) |
 | Meta Ads (official) | Connector (custom) | 🔑 | Everywhere | Meta's own server: campaign insights, diagnostics, catalogs, and creating or editing campaigns and budgets. | Facebook and Instagram reports, audits and changes. It can change live campaigns, so keep approvals on. | Connectors → Meta Ads → Connect. URL: `https://mcp.facebook.com/ads`. | [Meta docs](https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-overview) |
@@ -177,7 +187,7 @@ Where plugins come from:
 
 ## 9. Scraping, research and leads
 
-| Tool | Type | Status | Works in | What it does | Where to use it | Setup | Link |
+| Tool | How it works | Status | Works in | What it does | Where to use it | Setup | Link |
 |---|---|---|---|---|---|---|---|
 | Firecrawl | Connector + plugin (official) | ✅ | Everywhere | Scrape, crawl, map and search the web as clean data, plus company and people enrichment. | Competitor and content research, prospect lists. Uses Firecrawl credits. | Connector is connected. Claude Code: `/mcp` → firecrawl. | [Firecrawl](https://www.firecrawl.dev) |
 | Claude in Chrome | Browser extension | ✅ | This PC (in Chrome) | Claude works in your real Chrome with your logins. | Ad dashboards, CMSs, sites you're signed in to. Never for passwords or payments. | Install from claude.com/claude-in-chrome on each PC. | [claude.com](https://claude.com/claude-in-chrome) |
@@ -189,7 +199,7 @@ Where plugins come from:
 
 ## 10. Claude setup, quality and security
 
-| Tool | Type | Status | Works in | What it does | Where to use it | Setup | Link |
+| Tool | How it works | Status | Works in | What it does | Where to use it | Setup | Link |
 |---|---|---|---|---|---|---|---|
 | claude-code-setup | Plugin (official) | ✅ | Everywhere | Scans a project and recommends hooks, skills, MCP servers and subagents. | Setting up Claude Code on a new client project. | Included in setup. | [GitHub](https://github.com/anthropics/claude-plugins-official) |
 | Claude Security | Plugin (official) | ✅ | Everywhere | Agents that find exploitable vulnerabilities, verify each one and propose patches. | Before launching portals and apps with logins or payments. | Included in setup. | [GitHub](https://github.com/anthropics/claude-plugins-official) |
@@ -366,6 +376,7 @@ To make a project tell teammates which plugins it needs, commit this as `.claude
 | HubSpot or Asana fail with "does not support dynamic client registration" | Use their claude.ai connectors instead of the plugin's copy. |
 | claude.ai says "1 plugin failed validation" or skips a plugin | Open Manage marketplaces and click the red or yellow badge to see why. Common causes: a top-level `bin/` folder, or a skill folder whose name doesn't match the skill. Fix the entry in `.claude-plugin/marketplace.json` and push. |
 | `/watch` says setup needs attention | Install yt-dlp and ffmpeg: `winget install yt-dlp.yt-dlp Gyan.FFmpeg`. |
+| Meta Ads **Connect** fails | In the connector's settings choose **Use your own OAuth client** and enter your Meta app ID (see Meta's Ads MCP docs). |
 | shadcn or Playwright appear twice | They are also in Claude Desktop's own MCP config (`claude_desktop_config.json`). You can remove them there. |
 
 ---
