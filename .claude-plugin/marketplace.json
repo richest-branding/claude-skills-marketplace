@@ -13,7 +13,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/emilkowalski/skills.git",
-        "sha": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+        "sha": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
       },
       "homepage": "https://github.com/emilkowalski/skills",
       "strict": false,
@@ -120,7 +120,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-        "sha": "968fb3156775cd86f2b2be8652fa25971b9ecacd"
+        "sha": "8dcc92c1970fa40d204dcdcce42bda9862371501"
       },
       "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "strict": false
@@ -366,7 +366,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nvidia/skillspector.git",
-        "sha": "293a049b44203f5d61803e9f0c1b5686c9334ec8"
+        "sha": "aadffa3c4284877924df1b63e559ec3e8318281c"
       },
       "homepage": "https://github.com/nvidia/skillspector",
       "strict": false,
@@ -409,7 +409,7 @@
         "source": "git-subdir",
         "url": "https://github.com/d4vinci/Scrapling.git",
         "path": "agent-skill",
-        "sha": "006ca10c141f838f5e08c84083715230e7c847f7"
+        "sha": "e00416f065f4793e2f2f01a48b2c8787560fbdda"
       },
       "homepage": "https://github.com/d4vinci/Scrapling",
       "strict": false,
