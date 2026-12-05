@@ -55,7 +55,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/get-convex/agent-skills.git",
-        "sha": "8f62edb52d3ebeee45a181a58599317370d522ab"
+        "sha": "13849038a4d674250dceac448da2ae1a846d4d28"
       },
       "homepage": "https://github.com/get-convex/agent-skills",
       "strict": false,
@@ -90,7 +90,7 @@
         "source": "git-subdir",
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin",
-        "sha": "e1e768c1d6bf8f6397f31a143bcb560e44b24a12"
+        "sha": "fd00b34ef636a3b69b82e500b18370664dc9274e"
       },
       "homepage": "https://github.com/pbakaus/impeccable"
     },
@@ -120,7 +120,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-        "sha": "eceaaca451febd5d6928f7edde90809ad20d7831"
+        "sha": "81926e821c58e2fd2072db285ff21ae68c19d01f"
       },
       "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "strict": false
@@ -153,7 +153,7 @@
         "source": "git-subdir",
         "url": "https://github.com/vercel-labs/agent-browser.git",
         "path": "skills",
-        "sha": "90266338233d36efad9d037c989d7e70e67cb321"
+        "sha": "0d418bb0eb2a9b581670bd6ac69f1d0d5e237554"
       },
       "homepage": "https://github.com/vercel-labs/agent-browser",
       "strict": false,
@@ -167,7 +167,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/google/elephant-goldfish-model.git",
-        "sha": "2ed43dcb6afb4f5e26fa8b1c73f93ca3c1ec4057"
+        "sha": "76a453e766cc4c1db443304fce8d93254bb95dbd"
       },
       "homepage": "https://github.com/google/elephant-goldfish-model"
     },
@@ -249,7 +249,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/heydamir/unslop.git",
-        "sha": "620163eedb3529d9cd23a3994ed8d287d06f760d"
+        "sha": "8091f22aaf303843caf45528541f746b4767e3de"
       },
       "homepage": "https://github.com/heydamir/unslop"
     },
@@ -274,7 +274,7 @@
         "source": "git-subdir",
         "url": "https://github.com/ahujasid/blender-mcp.git",
         "path": "integrations/claude/mcp-for-blender",
-        "sha": "b66b87183782b2474d2ef74ab137420c4aadc4ed"
+        "sha": "69efd711b98d028424098e6deeb77f0327e2dcd6"
       },
       "homepage": "https://github.com/ahujasid/blender-mcp"
     },
@@ -325,7 +325,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/coreyhaines31/marketingskills.git",
-        "sha": "68882ca594fc09dccb6385118df4b06ded66a26e"
+        "sha": "7f27586ad939437a79600c5643278073cdbc089d"
       },
       "homepage": "https://github.com/coreyhaines31/marketingskills"
     },
@@ -346,7 +346,7 @@
         "source": "git-subdir",
         "url": "https://github.com/every-app/open-seo.git",
         "path": "plugins/openseo",
-        "sha": "956421868597ed5abc68407232e735da55744545"
+        "sha": "67c22388ece0ed8a7cdc0ea99120875263459a53"
       },
       "homepage": "https://github.com/every-app/open-seo"
     },
@@ -366,7 +366,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nvidia/skillspector.git",
-        "sha": "e71ddcfc6b28bbf56d79f0cf11f8da31f1168823"
+        "sha": "9af01233e8f77a83c230829787e243e56d5c24e7"
       },
       "homepage": "https://github.com/nvidia/skillspector",
       "strict": false,
@@ -394,7 +394,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/usestrix/strix.git",
-        "sha": "7995bcf9cd253c814e8044cc8f27d49b23397136"
+        "sha": "8215c77901eb6db6aa31aa719483460b0b9cf8a4"
       },
       "homepage": "https://github.com/usestrix/strix",
       "strict": false,
