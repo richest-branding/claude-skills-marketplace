@@ -41,7 +41,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/benjitaylor/agentation.git",
-        "sha": "0e3236eb1a0f5577852ab7bb5121f5dd46d42f1d"
+        "sha": "f27a3d8975e28f2e7b4e4e1759645a6db7c2397b"
       },
       "homepage": "https://github.com/benjitaylor/agentation",
       "strict": false,
@@ -90,7 +90,7 @@
         "source": "git-subdir",
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin",
-        "sha": "fd00b34ef636a3b69b82e500b18370664dc9274e"
+        "sha": "2c8eadfe116fd49e53ac8bc7e0b90495758335e5"
       },
       "homepage": "https://github.com/pbakaus/impeccable"
     },
@@ -120,7 +120,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-        "sha": "81926e821c58e2fd2072db285ff21ae68c19d01f"
+        "sha": "9b553f6f9ae69c4fa6d9cbeccc97f96d4c229d87"
       },
       "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "strict": false
@@ -153,7 +153,7 @@
         "source": "git-subdir",
         "url": "https://github.com/vercel-labs/agent-browser.git",
         "path": "skills",
-        "sha": "0d418bb0eb2a9b581670bd6ac69f1d0d5e237554"
+        "sha": "f5457eab66a1f086deb6a0052bad0df7003a9b96"
       },
       "homepage": "https://github.com/vercel-labs/agent-browser",
       "strict": false,
@@ -167,7 +167,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/google/elephant-goldfish-model.git",
-        "sha": "76a453e766cc4c1db443304fce8d93254bb95dbd"
+        "sha": "d35a61db814c81aa8714aee0087464867e1b9981"
       },
       "homepage": "https://github.com/google/elephant-goldfish-model"
     },
@@ -178,7 +178,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Graphify-Labs/graphify.git",
         "path": "skills",
-        "sha": "32836e2b92d7e5e65f709f6d920e4c13af5e59f6"
+        "sha": "0d369afe6710eb9dd22366fcca1ee28024083235"
       },
       "homepage": "https://github.com/Graphify-Labs/graphify",
       "strict": false,
