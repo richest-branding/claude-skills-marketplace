@@ -90,7 +90,7 @@
         "source": "git-subdir",
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin",
-        "sha": "d94baf8aebc4a470f0e81cddcb0795d7bf4b76a8"
+        "sha": "9196bd73e0dd7c6b949ace432922ed1fbc1236e8"
       },
       "homepage": "https://github.com/pbakaus/impeccable"
     },
@@ -120,7 +120,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-        "sha": "c07c6f51911d87841fefb4589e0ebeeb39e3b6d7"
+        "sha": "a3cceff753ff78e86908584bf1c36e4fbfb4365b"
       },
       "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "strict": false
@@ -153,7 +153,7 @@
         "source": "git-subdir",
         "url": "https://github.com/vercel-labs/agent-browser.git",
         "path": "skills",
-        "sha": "f5457eab66a1f086deb6a0052bad0df7003a9b96"
+        "sha": "5e837c34b155d745e8d21b3e16726b53feded2b9"
       },
       "homepage": "https://github.com/vercel-labs/agent-browser",
       "strict": false,
@@ -167,7 +167,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/google/elephant-goldfish-model.git",
-        "sha": "e295575105a0877cf5773d315001192d2993b775"
+        "sha": "91dd99f155635f29bbd2949831006dc01feabdb5"
       },
       "homepage": "https://github.com/google/elephant-goldfish-model"
     },
@@ -178,7 +178,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Graphify-Labs/graphify.git",
         "path": "skills",
-        "sha": "da1245e367935c31d41d6ec99d9d9b6f6f213134"
+        "sha": "b2d70c5cfb1c125f26d323da933844a23802487d"
       },
       "homepage": "https://github.com/Graphify-Labs/graphify",
       "strict": false,
@@ -214,7 +214,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/21st-dev/magic-mcp.git",
-        "sha": "6b5299e8a83ceffa73d4fc4e148905bb3eeeeb55"
+        "sha": "4c9de1cef4d47d37a5a5a02880c93e4a8c3b0847"
       },
       "homepage": "https://21st.dev/mcp"
     },
@@ -274,7 +274,7 @@
         "source": "git-subdir",
         "url": "https://github.com/ahujasid/blender-mcp.git",
         "path": "integrations/claude/mcp-for-blender",
-        "sha": "69efd711b98d028424098e6deeb77f0327e2dcd6"
+        "sha": "7bb410676253997ff174edc08a460f7e49baeeea"
       },
       "homepage": "https://github.com/ahujasid/blender-mcp"
     },
@@ -294,7 +294,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/remotion-dev/claude-code-plugin.git",
-        "sha": "cd5e0fe2bedff64c41ed6eef59738ed4b0670cf0"
+        "sha": "b584a6ad3fe21fde8a5dcace6c4ad7dcbc509ada"
       },
       "homepage": "https://github.com/remotion-dev/claude-code-plugin"
     },
@@ -409,7 +409,7 @@
         "source": "git-subdir",
         "url": "https://github.com/d4vinci/Scrapling.git",
         "path": "agent-skill",
-        "sha": "6a884032968ca97fb503d9628848454e59b06f10"
+        "sha": "d36a41dcd85902b546d896a5497804ee33f1ff8f"
       },
       "homepage": "https://github.com/d4vinci/Scrapling",
       "strict": false,
