@@ -13,7 +13,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/emilkowalski/skills.git",
-        "sha": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf"
+        "sha": "1251a9da920a3bb161f5210fa812c0d5e3405712"
       },
       "homepage": "https://github.com/emilkowalski/skills",
       "strict": false,
@@ -90,7 +90,7 @@
         "source": "git-subdir",
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin",
-        "sha": "9196bd73e0dd7c6b949ace432922ed1fbc1236e8"
+        "sha": "446a8aa66ce04ca9cfc5290c8b6352507cb57942"
       },
       "homepage": "https://github.com/pbakaus/impeccable"
     },
@@ -120,7 +120,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-        "sha": "a3cceff753ff78e86908584bf1c36e4fbfb4365b"
+        "sha": "9ea32acb021f2a8cc1389cc941f9219c75d16e8e"
       },
       "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "strict": false
@@ -153,7 +153,7 @@
         "source": "git-subdir",
         "url": "https://github.com/vercel-labs/agent-browser.git",
         "path": "skills",
-        "sha": "5e837c34b155d745e8d21b3e16726b53feded2b9"
+        "sha": "95bad4a1944efb5f38824f9a81ab0b4c27825be6"
       },
       "homepage": "https://github.com/vercel-labs/agent-browser",
       "strict": false,
@@ -167,7 +167,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/google/elephant-goldfish-model.git",
-        "sha": "91dd99f155635f29bbd2949831006dc01feabdb5"
+        "sha": "4b0b3ba3ad539dde881cf311a981bf1716caa2a0"
       },
       "homepage": "https://github.com/google/elephant-goldfish-model"
     },
@@ -178,7 +178,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Graphify-Labs/graphify.git",
         "path": "skills",
-        "sha": "b2d70c5cfb1c125f26d323da933844a23802487d"
+        "sha": "10e7522ede1b4ddd1421bdc6c710988dfe9bc35a"
       },
       "homepage": "https://github.com/Graphify-Labs/graphify",
       "strict": false,
@@ -325,7 +325,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/coreyhaines31/marketingskills.git",
-        "sha": "b985a4d730746020a35e0cc5b40b41ce09b296d4"
+        "sha": "911ac974ec2f6891e99622f6fa4b5233fde86878"
       },
       "homepage": "https://github.com/coreyhaines31/marketingskills"
     },
@@ -335,7 +335,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/AminForou/mcp-gsc.git",
-        "sha": "fb2330c16f45c0adf0a8c4981364a4b26f30df41"
+        "sha": "611fd4e956d6bf5071a6fe5d1e94bdddb0f6556f"
       },
       "homepage": "https://github.com/AminForou/mcp-gsc"
     },
@@ -366,7 +366,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nvidia/skillspector.git",
-        "sha": "9af01233e8f77a83c230829787e243e56d5c24e7"
+        "sha": "7a9e5a5495a638df7fe93a7c1543b9a4dc97ab35"
       },
       "homepage": "https://github.com/nvidia/skillspector",
       "strict": false,
@@ -394,7 +394,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/usestrix/strix.git",
-        "sha": "a5156209d2534d7e330177f55a56d8864ff251ab"
+        "sha": "3ff18754375a68d5dc8a9898a169a52d39702498"
       },
       "homepage": "https://github.com/usestrix/strix",
       "strict": false,
