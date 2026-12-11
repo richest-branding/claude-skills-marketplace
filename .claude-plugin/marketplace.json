@@ -27,7 +27,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/vercel-labs/agent-skills.git",
-        "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
+        "sha": "18e8440f8e9eebe072fe1617bf19af957e942a97"
       },
       "homepage": "https://github.com/vercel-labs/agent-skills",
       "strict": false,
@@ -90,7 +90,7 @@
         "source": "git-subdir",
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin",
-        "sha": "06493d77ec5f6cef2d6feca5d7d5f96ed4566f38"
+        "sha": "bc91dceb9443dfa14e8c2f4b1e50cfeb30a8d382"
       },
       "homepage": "https://github.com/pbakaus/impeccable"
     },
@@ -153,7 +153,7 @@
         "source": "git-subdir",
         "url": "https://github.com/vercel-labs/agent-browser.git",
         "path": "skills",
-        "sha": "fd77245d0d287c96cf6810a1ef0baa41d11cf9bb"
+        "sha": "ddf1e81cacfaf5c1e3fc2c004e4372875e03f38c"
       },
       "homepage": "https://github.com/vercel-labs/agent-browser",
       "strict": false,
@@ -167,7 +167,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/google/elephant-goldfish-model.git",
-        "sha": "449cda076143fca87b6696bab59ca2c65d9f309a"
+        "sha": "68238d8db16af931b23c508c6d03bef6f8f16b07"
       },
       "homepage": "https://github.com/google/elephant-goldfish-model"
     },
@@ -249,7 +249,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/heydamir/unslop.git",
-        "sha": "8091f22aaf303843caf45528541f746b4767e3de"
+        "sha": "896748a3220f50b16070b065941d9abba9e9b4f3"
       },
       "homepage": "https://github.com/heydamir/unslop"
     },
@@ -325,7 +325,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/coreyhaines31/marketingskills.git",
-        "sha": "e3c5fbbd53ff1d45fd9e868025a78f23064383e3"
+        "sha": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1"
       },
       "homepage": "https://github.com/coreyhaines31/marketingskills"
     },
@@ -366,7 +366,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nvidia/skillspector.git",
-        "sha": "59827668ac6286b3dd7209fa970855d0e9afa2be"
+        "sha": "87229b3e73177bf1970d27915b3716ecb3d78eb9"
       },
       "homepage": "https://github.com/nvidia/skillspector",
       "strict": false,
@@ -394,7 +394,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/usestrix/strix.git",
-        "sha": "3ff18754375a68d5dc8a9898a169a52d39702498"
+        "sha": "ff366ead81d8be5efa01117b6982aee3f55085ec"
       },
       "homepage": "https://github.com/usestrix/strix",
       "strict": false,
