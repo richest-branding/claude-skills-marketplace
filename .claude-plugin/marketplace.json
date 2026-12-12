@@ -90,7 +90,7 @@
         "source": "git-subdir",
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin",
-        "sha": "bc91dceb9443dfa14e8c2f4b1e50cfeb30a8d382"
+        "sha": "d5d8b7526ed8818e8715ae446ed60dc3d949c900"
       },
       "homepage": "https://github.com/pbakaus/impeccable"
     },
@@ -120,7 +120,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-        "sha": "95b29e8302d486bb41278b3e0d3602637d7e059a"
+        "sha": "d638695a5f42a9ccf347025b6703872183d86f1d"
       },
       "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "strict": false
@@ -153,7 +153,7 @@
         "source": "git-subdir",
         "url": "https://github.com/vercel-labs/agent-browser.git",
         "path": "skills",
-        "sha": "ddf1e81cacfaf5c1e3fc2c004e4372875e03f38c"
+        "sha": "8e9f220d597179f9176e1b0c99f569fd2ef40f8e"
       },
       "homepage": "https://github.com/vercel-labs/agent-browser",
       "strict": false,
@@ -167,7 +167,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/google/elephant-goldfish-model.git",
-        "sha": "68238d8db16af931b23c508c6d03bef6f8f16b07"
+        "sha": "0ea9ff6db731676878ede3385cf99a2e4fdf0c16"
       },
       "homepage": "https://github.com/google/elephant-goldfish-model"
     },
@@ -178,7 +178,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Graphify-Labs/graphify.git",
         "path": "skills",
-        "sha": "10e7522ede1b4ddd1421bdc6c710988dfe9bc35a"
+        "sha": "464e551a0dea57f821965c5b2085ab0aa99dfc53"
       },
       "homepage": "https://github.com/Graphify-Labs/graphify",
       "strict": false,
@@ -394,7 +394,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/usestrix/strix.git",
-        "sha": "ff366ead81d8be5efa01117b6982aee3f55085ec"
+        "sha": "0ac7e0ee646a00a29edbd771ef265141e39dc207"
       },
       "homepage": "https://github.com/usestrix/strix",
       "strict": false,
