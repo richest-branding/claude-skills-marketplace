@@ -13,7 +13,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/emilkowalski/skills.git",
-        "sha": "8660acef2380863cd8a6f40febd208e4f396d0d2"
+        "sha": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a"
       },
       "homepage": "https://github.com/emilkowalski/skills",
       "strict": false,
@@ -55,7 +55,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/get-convex/agent-skills.git",
-        "sha": "6ef621d63f099891628bb3ccb75403eddff69b20"
+        "sha": "d06f2e4ec07e4db6369b23977b979fcbc16eba62"
       },
       "homepage": "https://github.com/get-convex/agent-skills",
       "strict": false,
@@ -90,7 +90,7 @@
         "source": "git-subdir",
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin",
-        "sha": "637e3adaa1adc72a38bbb80c82e1f200f239ceec"
+        "sha": "476a2f7f355f3787f9239d553344305d546c070d"
       },
       "homepage": "https://github.com/pbakaus/impeccable"
     },
@@ -120,7 +120,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-        "sha": "4c3e245ba35b05be63768977a7e185acb95d77d4"
+        "sha": "b8120d26abb98dd435d8fdc47f780e44475b357b"
       },
       "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "strict": false
@@ -153,7 +153,7 @@
         "source": "git-subdir",
         "url": "https://github.com/vercel-labs/agent-browser.git",
         "path": "skills",
-        "sha": "d0f06133e8e30f699c6ac7d435e4dd04c899beea"
+        "sha": "879d395ebe80cb7f81d4725341d76e478bbc7844"
       },
       "homepage": "https://github.com/vercel-labs/agent-browser",
       "strict": false,
@@ -167,7 +167,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/google/elephant-goldfish-model.git",
-        "sha": "9e9b7175c6f0ec0eaa4650d87530375bd3d6aba8"
+        "sha": "c78ce56752ee0b15feacc182cb7cd92c4e58b0e8"
       },
       "homepage": "https://github.com/google/elephant-goldfish-model"
     },
@@ -178,7 +178,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Graphify-Labs/graphify.git",
         "path": "skills",
-        "sha": "27692ddcecec0e183315329e8f418a7c1ff62244"
+        "sha": "08d047a1e1e3f6fb7369e866bc8e335aeb48feb3"
       },
       "homepage": "https://github.com/Graphify-Labs/graphify",
       "strict": false,
@@ -366,7 +366,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nvidia/skillspector.git",
-        "sha": "507556b02a3025923859f9e6bc3b539d46ef8c4e"
+        "sha": "9b16090a258992b6aa519e7a7ef89cce76d14ff3"
       },
       "homepage": "https://github.com/nvidia/skillspector",
       "strict": false,
@@ -380,7 +380,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/cloudflare/security-audit-skill.git",
-        "sha": "1a5ad720191a34d5dee2ea9f269949a94f674960"
+        "sha": "0f8d276b99c3d6ad50bd37c919d8ee76f92c5ba9"
       },
       "homepage": "https://github.com/cloudflare/security-audit-skill",
       "strict": false,
@@ -394,7 +394,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/usestrix/strix.git",
-        "sha": "3b7917ddb5948c19e37eec485b72b579ecf775b6"
+        "sha": "9ae36aca3a71f78928dac840468d507785d843b3"
       },
       "homepage": "https://github.com/usestrix/strix",
       "strict": false,
