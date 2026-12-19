@@ -90,7 +90,7 @@
         "source": "git-subdir",
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin",
-        "sha": "e27f603ee6259fd7a7bc1429b9006a1bb3f16bca"
+        "sha": "46fe6de8d5e75961bf8c950f2b6126ca9044c7a6"
       },
       "homepage": "https://github.com/pbakaus/impeccable"
     },
@@ -120,7 +120,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-        "sha": "33026f90ac8b5f9953d8e4c8c33c7c695b072d1e"
+        "sha": "babcba7506f82f64221d38b2899698dcd046bced"
       },
       "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "strict": false
@@ -153,7 +153,7 @@
         "source": "git-subdir",
         "url": "https://github.com/vercel-labs/agent-browser.git",
         "path": "skills",
-        "sha": "ed013c7919d514160a27a821e76874c12e7177ad"
+        "sha": "bc164e7293773c52daa7444d79984543099a5c2f"
       },
       "homepage": "https://github.com/vercel-labs/agent-browser",
       "strict": false,
@@ -167,7 +167,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/google/elephant-goldfish-model.git",
-        "sha": "999dbc8f3d621912876b7f9321c8fd0f4e8f7d5a"
+        "sha": "15c1636b749f143a81c4b63d0b2ab32ef4ee7829"
       },
       "homepage": "https://github.com/google/elephant-goldfish-model"
     },
@@ -178,7 +178,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Graphify-Labs/graphify.git",
         "path": "skills",
-        "sha": "eb02e19fdc098cae53fec3b65788902c29dd61a1"
+        "sha": "05849b4d4fca94a4cba8b70501346720246106ed"
       },
       "homepage": "https://github.com/Graphify-Labs/graphify",
       "strict": false,
@@ -249,7 +249,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/heydamir/unslop.git",
-        "sha": "896748a3220f50b16070b065941d9abba9e9b4f3"
+        "sha": "7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd"
       },
       "homepage": "https://github.com/heydamir/unslop"
     },
@@ -366,7 +366,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nvidia/skillspector.git",
-        "sha": "7f92245f0cbe2dbb0fc4216e8a38c78de5df028c"
+        "sha": "c41a67a6e4a1832d0af964e4880f3f930863f602"
       },
       "homepage": "https://github.com/nvidia/skillspector",
       "strict": false,
@@ -394,7 +394,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/usestrix/strix.git",
-        "sha": "9ae36aca3a71f78928dac840468d507785d843b3"
+        "sha": "352d8da049f565b261fb0d9c90e52542358e51be"
       },
       "homepage": "https://github.com/usestrix/strix",
       "strict": false,
