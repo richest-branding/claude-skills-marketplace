@@ -90,7 +90,7 @@
         "source": "git-subdir",
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin",
-        "sha": "46fe6de8d5e75961bf8c950f2b6126ca9044c7a6"
+        "sha": "ba1ff6f68a9f5ac8b0ef3275214765a0ec41a83f"
       },
       "homepage": "https://github.com/pbakaus/impeccable"
     },
@@ -120,7 +120,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-        "sha": "babcba7506f82f64221d38b2899698dcd046bced"
+        "sha": "8509e35047841af7ea840330e6b583047bdbb724"
       },
       "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "strict": false
@@ -153,7 +153,7 @@
         "source": "git-subdir",
         "url": "https://github.com/vercel-labs/agent-browser.git",
         "path": "skills",
-        "sha": "bc164e7293773c52daa7444d79984543099a5c2f"
+        "sha": "bd5d91b1a0c56ea784a2198fb2e55b228d1c2559"
       },
       "homepage": "https://github.com/vercel-labs/agent-browser",
       "strict": false,
@@ -167,7 +167,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/google/elephant-goldfish-model.git",
-        "sha": "15c1636b749f143a81c4b63d0b2ab32ef4ee7829"
+        "sha": "3eeb6e990fce6b160e68811fb7534247c6a26a80"
       },
       "homepage": "https://github.com/google/elephant-goldfish-model"
     },
