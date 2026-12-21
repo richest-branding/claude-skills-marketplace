@@ -90,7 +90,7 @@
         "source": "git-subdir",
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin",
-        "sha": "ba1ff6f68a9f5ac8b0ef3275214765a0ec41a83f"
+        "sha": "509ebf43a9540fce3ce67f904ce05768db76649d"
       },
       "homepage": "https://github.com/pbakaus/impeccable"
     },
@@ -120,7 +120,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-        "sha": "8509e35047841af7ea840330e6b583047bdbb724"
+        "sha": "3e3f09bd454a282ca9e23d13b6d9a427f97ad169"
       },
       "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "strict": false
@@ -153,7 +153,7 @@
         "source": "git-subdir",
         "url": "https://github.com/vercel-labs/agent-browser.git",
         "path": "skills",
-        "sha": "bd5d91b1a0c56ea784a2198fb2e55b228d1c2559"
+        "sha": "04a1760c08d130cb8d2da1073d1f9cb5a7b6503d"
       },
       "homepage": "https://github.com/vercel-labs/agent-browser",
       "strict": false,
@@ -178,7 +178,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Graphify-Labs/graphify.git",
         "path": "skills",
-        "sha": "05849b4d4fca94a4cba8b70501346720246106ed"
+        "sha": "2229fd5871a460d383406b889fe3ba1f7108a418"
       },
       "homepage": "https://github.com/Graphify-Labs/graphify",
       "strict": false,
@@ -409,7 +409,7 @@
         "source": "git-subdir",
         "url": "https://github.com/d4vinci/Scrapling.git",
         "path": "agent-skill",
-        "sha": "dc33a21e0a5cb56ec7dfeff11b819b73ad4d6bb8"
+        "sha": "b6d1bb2bf6b545038210027e6ddc4731cf1d7e40"
       },
       "homepage": "https://github.com/d4vinci/Scrapling",
       "strict": false,
