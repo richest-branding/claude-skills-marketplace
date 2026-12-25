@@ -90,7 +90,7 @@
         "source": "git-subdir",
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin",
-        "sha": "a6ee310ec2cd7dd51334d47a111dd25fc38ecdef"
+        "sha": "dfc1d237aa85aace4f0a0b5d3dfd14a41626803a"
       },
       "homepage": "https://github.com/pbakaus/impeccable"
     },
@@ -120,7 +120,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-        "sha": "ac914674f125a7db527ce23a5070269ba045ad3f"
+        "sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
       },
       "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "strict": false
@@ -153,7 +153,7 @@
         "source": "git-subdir",
         "url": "https://github.com/vercel-labs/agent-browser.git",
         "path": "skills",
-        "sha": "4afc37cda839e2b6c6811c8967cfea98e8193492"
+        "sha": "335ab46ba904ae5f899f7024edbcd93d2464e705"
       },
       "homepage": "https://github.com/vercel-labs/agent-browser",
       "strict": false,
@@ -214,7 +214,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/21st-dev/magic-mcp.git",
-        "sha": "256ec4d2e1a6acd911fb9f8e10f5db9bcf41dc1a"
+        "sha": "1d2f4f380841dc1fa5a1d4661665f0aa3be56117"
       },
       "homepage": "https://21st.dev/mcp"
     },
@@ -315,7 +315,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/AgriciDaniel/claude-seo.git",
-        "sha": "f599db7b1f4dbc3208ae0991792fc4b52181290a"
+        "sha": "63e1a5905c709e2149f0143d6c29b67892baa140"
       },
       "homepage": "https://github.com/AgriciDaniel/claude-seo"
     },
@@ -346,7 +346,7 @@
         "source": "git-subdir",
         "url": "https://github.com/every-app/open-seo.git",
         "path": "plugins/openseo",
-        "sha": "0c8af8d291f42416aa86535eaf107b08538eaae0"
+        "sha": "326d05619022b6d31d6cf99f086730af4c6767bc"
       },
       "homepage": "https://github.com/every-app/open-seo"
     },
@@ -394,7 +394,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/usestrix/strix.git",
-        "sha": "cd443cebc7be1518a30fdc8e0c7b17bbc0528449"
+        "sha": "1435efc26a73d0fcf7f8f2e572c610980716d71d"
       },
       "homepage": "https://github.com/usestrix/strix",
       "strict": false,
