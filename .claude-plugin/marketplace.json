@@ -90,7 +90,7 @@
         "source": "git-subdir",
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin",
-        "sha": "dfc1d237aa85aace4f0a0b5d3dfd14a41626803a"
+        "sha": "db524262c0fb5816e768eb54929d5ff7bcd0b143"
       },
       "homepage": "https://github.com/pbakaus/impeccable"
     },
@@ -120,7 +120,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-        "sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
+        "sha": "05005b894a4aea3a95158811623df70d3e7ce00d"
       },
       "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "strict": false
@@ -153,7 +153,7 @@
         "source": "git-subdir",
         "url": "https://github.com/vercel-labs/agent-browser.git",
         "path": "skills",
-        "sha": "335ab46ba904ae5f899f7024edbcd93d2464e705"
+        "sha": "e461e8e92fc8b90d1952259f52b0351045ee6594"
       },
       "homepage": "https://github.com/vercel-labs/agent-browser",
       "strict": false,
@@ -214,7 +214,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/21st-dev/magic-mcp.git",
-        "sha": "1d2f4f380841dc1fa5a1d4661665f0aa3be56117"
+        "sha": "d64bbc3047ffab8e35991da70fbccb271f5d9b34"
       },
       "homepage": "https://21st.dev/mcp"
     },
