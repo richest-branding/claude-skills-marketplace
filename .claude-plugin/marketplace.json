@@ -13,7 +13,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/emilkowalski/skills.git",
-        "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+        "sha": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
       },
       "homepage": "https://github.com/emilkowalski/skills",
       "strict": false,
@@ -90,7 +90,7 @@
         "source": "git-subdir",
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin",
-        "sha": "db524262c0fb5816e768eb54929d5ff7bcd0b143"
+        "sha": "6e7765487e0753ba4ac7fd9cd8af6b6086e7d78a"
       },
       "homepage": "https://github.com/pbakaus/impeccable"
     },
@@ -120,7 +120,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-        "sha": "05005b894a4aea3a95158811623df70d3e7ce00d"
+        "sha": "6232af2d96dd32274d7fbbac67c3ae3f3fffc71d"
       },
       "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "strict": false
@@ -178,7 +178,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Graphify-Labs/graphify.git",
         "path": "skills",
-        "sha": "93060102f482ff4c757344187fe51b0192bdc3ad"
+        "sha": "64c17f0f08cccbb0ac08a538d5879ddf136c4352"
       },
       "homepage": "https://github.com/Graphify-Labs/graphify",
       "strict": false,
@@ -249,7 +249,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/heydamir/unslop.git",
-        "sha": "7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd"
+        "sha": "86c7e48a902b3ebab404a79489efdf16ae068773"
       },
       "homepage": "https://github.com/heydamir/unslop"
     },
@@ -284,7 +284,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/arjun988/blender-skills.git",
-        "sha": "7b6c2b12b00c9774d4e504f785db32ce9761f250"
+        "sha": "357fc8f940ecebb71ded65d114c1f4b8ee115c26"
       },
       "homepage": "https://github.com/arjun988/blender-skills"
     },
