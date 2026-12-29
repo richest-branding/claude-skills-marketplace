@@ -90,7 +90,7 @@
         "source": "git-subdir",
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin",
-        "sha": "4216d6b1d942f86182a098b63badabaff4019138"
+        "sha": "814eac1833422d0d17069e36d81cffcf32acd73e"
       },
       "homepage": "https://github.com/pbakaus/impeccable"
     },
@@ -120,7 +120,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-        "sha": "336a501bafa5d34c3d91f39b45d35636d410252b"
+        "sha": "c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6"
       },
       "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "strict": false
@@ -167,7 +167,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/google/elephant-goldfish-model.git",
-        "sha": "b60338cdfbccfd2783ada25473513f3b2a20ac5f"
+        "sha": "b3f67f34b64fa86fee6fb5998915a2f1fb5cb496"
       },
       "homepage": "https://github.com/google/elephant-goldfish-model"
     },
@@ -274,7 +274,7 @@
         "source": "git-subdir",
         "url": "https://github.com/ahujasid/blender-mcp.git",
         "path": "integrations/claude/mcp-for-blender",
-        "sha": "ed60f22a78d1a30e57178622092dcb6bda0fa9e6"
+        "sha": "b4b723bbe1f26c3c24ac14802c31eabddc50b0d9"
       },
       "homepage": "https://github.com/ahujasid/blender-mcp"
     },
@@ -284,7 +284,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/arjun988/blender-skills.git",
-        "sha": "a681018a9acf664e9e0d3a23f4581aa7e774fae0"
+        "sha": "7738b6a02d974a4c6c40ae071ac9e5976b104f26"
       },
       "homepage": "https://github.com/arjun988/blender-skills"
     },
@@ -325,7 +325,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/coreyhaines31/marketingskills.git",
-        "sha": "52e78c716af775e50b80f72025413872aa0b09b5"
+        "sha": "47035bbd89c1b472dc54c011189d234d68e9c234"
       },
       "homepage": "https://github.com/coreyhaines31/marketingskills"
     },
@@ -346,7 +346,7 @@
         "source": "git-subdir",
         "url": "https://github.com/every-app/open-seo.git",
         "path": "plugins/openseo",
-        "sha": "326d05619022b6d31d6cf99f086730af4c6767bc"
+        "sha": "cda23ef7332022fffc78dedff583a531aecb6ff3"
       },
       "homepage": "https://github.com/every-app/open-seo"
     },
@@ -366,7 +366,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nvidia/skillspector.git",
-        "sha": "c41a67a6e4a1832d0af964e4880f3f930863f602"
+        "sha": "94770978f4a3d2301cc5aced8063e926f143a0b7"
       },
       "homepage": "https://github.com/nvidia/skillspector",
       "strict": false,
