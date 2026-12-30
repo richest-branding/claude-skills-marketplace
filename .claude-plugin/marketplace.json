@@ -90,7 +90,7 @@
         "source": "git-subdir",
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin",
-        "sha": "814eac1833422d0d17069e36d81cffcf32acd73e"
+        "sha": "98b3a9d307d5e2477bac5fba66b557c8728bf3ad"
       },
       "homepage": "https://github.com/pbakaus/impeccable"
     },
@@ -178,7 +178,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Graphify-Labs/graphify.git",
         "path": "skills",
-        "sha": "1ecd1cd3829bd02332ef0f11e3ea66ded9602560"
+        "sha": "5e47ba759087462481ac1903a94134d394b83c48"
       },
       "homepage": "https://github.com/Graphify-Labs/graphify",
       "strict": false,
@@ -214,7 +214,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/21st-dev/magic-mcp.git",
-        "sha": "d88f4c188518eecc006bec65bcc1d511bdff01b9"
+        "sha": "eaa049934af947e668fc529bcf9580a6f9070955"
       },
       "homepage": "https://21st.dev/mcp"
     },
@@ -284,7 +284,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/arjun988/blender-skills.git",
-        "sha": "7738b6a02d974a4c6c40ae071ac9e5976b104f26"
+        "sha": "7867ac6d76b274f6b7fce65d53d996e4aed3ef2c"
       },
       "homepage": "https://github.com/arjun988/blender-skills"
     },
@@ -346,7 +346,7 @@
         "source": "git-subdir",
         "url": "https://github.com/every-app/open-seo.git",
         "path": "plugins/openseo",
-        "sha": "cda23ef7332022fffc78dedff583a531aecb6ff3"
+        "sha": "b0686cc0ca0a80b2afe05a122b0266cbb63692d3"
       },
       "homepage": "https://github.com/every-app/open-seo"
     },
@@ -366,7 +366,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nvidia/skillspector.git",
-        "sha": "94770978f4a3d2301cc5aced8063e926f143a0b7"
+        "sha": "ce87116417b034365eca9e9b06a1ba6d185d35b0"
       },
       "homepage": "https://github.com/nvidia/skillspector",
       "strict": false,
@@ -394,7 +394,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/usestrix/strix.git",
-        "sha": "1435efc26a73d0fcf7f8f2e572c610980716d71d"
+        "sha": "0477eb6ddb73f99919953f5784063da18a910fef"
       },
       "homepage": "https://github.com/usestrix/strix",
       "strict": false,
