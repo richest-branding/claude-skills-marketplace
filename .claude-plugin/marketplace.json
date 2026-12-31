@@ -153,7 +153,7 @@
         "source": "git-subdir",
         "url": "https://github.com/vercel-labs/agent-browser.git",
         "path": "skills",
-        "sha": "e461e8e92fc8b90d1952259f52b0351045ee6594"
+        "sha": "e8d8cd2531f4b945c2d442b23cdadad7f80d3b80"
       },
       "homepage": "https://github.com/vercel-labs/agent-browser",
       "strict": false,
@@ -167,7 +167,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/google/elephant-goldfish-model.git",
-        "sha": "b3f67f34b64fa86fee6fb5998915a2f1fb5cb496"
+        "sha": "74cb79cc3eaf0a0061aaeede6444529af1acfde0"
       },
       "homepage": "https://github.com/google/elephant-goldfish-model"
     },
@@ -178,7 +178,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Graphify-Labs/graphify.git",
         "path": "skills",
-        "sha": "5e47ba759087462481ac1903a94134d394b83c48"
+        "sha": "ceb04c798b4043608bfa890b1eb2483cd0abc16f"
       },
       "homepage": "https://github.com/Graphify-Labs/graphify",
       "strict": false,
@@ -214,7 +214,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/21st-dev/magic-mcp.git",
-        "sha": "eaa049934af947e668fc529bcf9580a6f9070955"
+        "sha": "94ae77ce43bb51281e50cb892b65c868c59bff77"
       },
       "homepage": "https://21st.dev/mcp"
     },
@@ -346,7 +346,7 @@
         "source": "git-subdir",
         "url": "https://github.com/every-app/open-seo.git",
         "path": "plugins/openseo",
-        "sha": "b0686cc0ca0a80b2afe05a122b0266cbb63692d3"
+        "sha": "f835ecf9260fdea78a972ccccb89b475a231c71f"
       },
       "homepage": "https://github.com/every-app/open-seo"
     },
@@ -366,7 +366,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nvidia/skillspector.git",
-        "sha": "ce87116417b034365eca9e9b06a1ba6d185d35b0"
+        "sha": "7a8c3264ea5d240b564176ea1024aad6e1f00950"
       },
       "homepage": "https://github.com/nvidia/skillspector",
       "strict": false,
