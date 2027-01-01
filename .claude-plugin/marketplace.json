@@ -90,7 +90,7 @@
         "source": "git-subdir",
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin",
-        "sha": "98b3a9d307d5e2477bac5fba66b557c8728bf3ad"
+        "sha": "9675a0585dc029209807bc9cf8ae61a3a0999ca2"
       },
       "homepage": "https://github.com/pbakaus/impeccable"
     },
@@ -346,7 +346,7 @@
         "source": "git-subdir",
         "url": "https://github.com/every-app/open-seo.git",
         "path": "plugins/openseo",
-        "sha": "f835ecf9260fdea78a972ccccb89b475a231c71f"
+        "sha": "6f936f05de193a8aa8027d373d14ac775d3f3458"
       },
       "homepage": "https://github.com/every-app/open-seo"
     },
@@ -409,7 +409,7 @@
         "source": "git-subdir",
         "url": "https://github.com/d4vinci/Scrapling.git",
         "path": "agent-skill",
-        "sha": "5ada7ab81b4e82423b78b95f71a716182730f8b8"
+        "sha": "6877d2df11ac4b006ce55cb0f5f10a5f06b25615"
       },
       "homepage": "https://github.com/d4vinci/Scrapling",
       "strict": false,
