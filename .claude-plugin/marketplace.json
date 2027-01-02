@@ -13,7 +13,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/emilkowalski/skills.git",
-        "sha": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
+        "sha": "f5ea3bc7340940483154e298c5c30905bad43b94"
       },
       "homepage": "https://github.com/emilkowalski/skills",
       "strict": false,
@@ -90,7 +90,7 @@
         "source": "git-subdir",
         "url": "https://github.com/pbakaus/impeccable.git",
         "path": "plugin",
-        "sha": "9675a0585dc029209807bc9cf8ae61a3a0999ca2"
+        "sha": "a4c486206b5f17c7aab885bc314046352c62877a"
       },
       "homepage": "https://github.com/pbakaus/impeccable"
     },
@@ -120,7 +120,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-        "sha": "c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6"
+        "sha": "4904191fb2b6a56c90d6b8cd10c50462a578dd29"
       },
       "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "strict": false
@@ -178,7 +178,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Graphify-Labs/graphify.git",
         "path": "skills",
-        "sha": "ceb04c798b4043608bfa890b1eb2483cd0abc16f"
+        "sha": "6f8b2d1da28a9b53b7282ea2bfdaa90f1032f770"
       },
       "homepage": "https://github.com/Graphify-Labs/graphify",
       "strict": false,
@@ -315,7 +315,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/AgriciDaniel/claude-seo.git",
-        "sha": "63e1a5905c709e2149f0143d6c29b67892baa140"
+        "sha": "16d479239eaa83f1e2da6a2c8ad088f673c7a280"
       },
       "homepage": "https://github.com/AgriciDaniel/claude-seo"
     },
@@ -346,7 +346,7 @@
         "source": "git-subdir",
         "url": "https://github.com/every-app/open-seo.git",
         "path": "plugins/openseo",
-        "sha": "6f936f05de193a8aa8027d373d14ac775d3f3458"
+        "sha": "bf1ea221bd0351be2919c20a20d0a2dd1fadb5f0"
       },
       "homepage": "https://github.com/every-app/open-seo"
     },
